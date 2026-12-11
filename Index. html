@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><title>Accueil - SoguiTech Design</title></head>
+<body>
+<a href="index.html">Accueil</a> | <a href="about.html">À propos</a> | <a href="services.html">Services</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Confidentialité</a>
+<h1>Bienvenue sur SoguiTech Design</h1>
+<p>Nous créons des sites web modernes, rapides et adaptés aux mobiles.</p>
+<h2>Pourquoi nous choisir ?</h2>
+<ul>
+  <li>Design professionnel</li>
+  <li>Sites rapides et sécurisés</li>
+  <li>Adapté aux téléphones</li>
+</ul>
+<p><a href="services.html">Voir nos services</a> | <a href="contact.html">Nous contacter</a></p>
+</body>
+</html>

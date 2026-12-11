@@ -1,0 +1,25 @@
+•Services. html
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><title>Services - SoguiTech Design</title></head>
+<body>
+<a href="index.html">Accueil</a> | <a href="about.html">À propos</a> | <a href="services.html">Services</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Confidentialité</a>
+<h1>Nos services</h1>
+<ul>
+  <li>Création de sites web modernes</li>
+  <li>Design responsive (mobile & desktop)</li>
+  <li>Référencement SEO</li>
+  <li>Maintenance et sécurité web</li>
+
+
+•About. html
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><title>À propos - SoguiTech Design</title></head>
+<body>
+<a href="index.html">Accueil</a> | <a href="about.html">À propos</a> | <a href="services.html">Services</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Confidentialité</a>
+<h1>À propos de SoguiTech Design</h1>
+<p>SoguiTech Design est une agence web basée à Conakry, en Guinée. Nous créons des sites web modernes, rapides et adaptés aux téléphones.</p>
+<p>Notre mission : aider les entreprises guinéennes à être visibles sur internet et à trouver plus de clients.</p>
+</body>
+</html>
